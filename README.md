@@ -36,12 +36,5 @@
 
 ---
 
-## 📊 GitHub Metrics
-
-<div align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=Megh-Rana&theme=dark&hide_border=false&include_all_commits=true&count_private=true" alt="Megh's GitHub Stats" />
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Megh-Rana&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages" />
-</div>
-
 ---
 📫 **Tinkering with OS modding, custom kernels, or embedded hardware?** Feel free to check out my repositories or reach out directly!
