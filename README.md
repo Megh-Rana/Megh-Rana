@@ -34,7 +34,6 @@
 * Deepening bare-metal microcontroller capabilities with PlatformIO.
 * Building full-stack web utilities with clean, functional UX.
 
----
 
 ---
 📫 **Tinkering with OS modding, custom kernels, or embedded hardware?** Feel free to check out my repositories or reach out directly!
